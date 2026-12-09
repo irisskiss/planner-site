@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy for Planner</title>
+    <style>
+        body { font: 17px/1.65 system-ui, sans-serif; color: #202735; background: #f5f7fb; margin: 0; }
+        main { max-width: 680px; margin: 4vh auto; padding: 24px; }
+        h1, h2, h3 { line-height: 1.25; }
+        h1 { font-size: clamp(2rem, 6vw, 3rem); color: #1262d6; }
+        h2 { margin-top: 2rem; font-size: 1.35rem; }
+        h3 { font-size: 1.05rem; }
+        a { color: #1259bd; overflow-wrap: anywhere; }
+        footer { margin-top: 40px; font-size: 15px; color: #556070; }
+    </style>
+</head>
+<body><main><h1>Privacy Policy for Planner</h1>
+<p><strong>Last updated: December 9, 2026</strong></p>
+<p>Planner is a browser extension developed and maintained by <strong>Irina Brovarskaya</strong>. Planner helps users work with Google Calendar by displaying upcoming events, providing reminders, allowing users to search, create and edit events, and supporting related calendar productivity features.</p>
+<p>This Privacy Policy explains what information Planner accesses, how that information is used, and how it is handled.</p>
+<h2>1. Information Planner May Access</h2>
+<p>To provide its core functionality, Planner may access the following information:</p>
+<h3>Google account information</h3>
+<p>Planner may access basic Google account information, such as the email address associated with the account, when required for authentication and calendar access.</p>
+<h3>Google Calendar data</h3>
+<p>Planner may access calendar information required to display and manage events, including:</p>
+<ul>
+    <li>calendar names</li>
+    <li>event titles</li>
+    <li>event descriptions</li>
+    <li>event dates and times</li>
+    <li>event locations</li>
+    <li>attendees</li>
+    <li>reminders</li>
+    <li>meeting links</li>
+    <li>other event-related information available through Google Calendar</li>
+</ul>
+<p>This information is used only to provide calendar functionality requested by the user.</p>
+<h3>Google Tasks data</h3>
+<p>If the related functionality is used, Planner may access Google Tasks data through the Google Tasks API.</p>
+<h3>Google Contacts data</h3>
+<p>If you enable attendee suggestions, Planner reads names and email addresses from Google Contacts and Other contacts using the Google People API. Planner caches contacts locally to suggest attendees as you type. The event and the attendees you select are sent to Google Calendar when you save the event.</p>
+<h3>Authentication data</h3>
+<p>Planner uses Google OAuth authentication to connect to Google services.</p>
+<p>OAuth access tokens or related authentication information may be processed or stored by the browser or extension as required to maintain the user's authenticated session.</p>
+<p>Planner does not ask users to provide their Google password directly.</p>
+<h3>Current webpage content</h3>
+<p>When the user explicitly activates a feature that creates an event from the currently open page, Planner may access information from that active browser tab, such as:</p>
+<ul>
+    <li>the page title</li>
+    <li>the page URL</li>
+    <li>selected text</li>
+    <li>relevant visible page content</li>
+</ul>
+<p>This access occurs only in connection with a user-initiated action.</p>
+<p>Planner does not use this functionality to continuously monitor browsing history.</p>
+<h3>Extension settings and local data</h3>
+<p>Planner stores information locally in the browser that is required for its operation, including:</p>
+<ul>
+    <li>extension settings</li>
+    <li>reminder settings</li>
+    <li>notification state</li>
+    <li>calendar and event cache</li>
+    <li>synchronization state</li>
+    <li>interface preferences</li>
+    <li>other technical data necessary for the extension to function</li>
+</ul>
+<h2>2. How Information Is Used</h2>
+<p>Planner uses accessed information only to provide and improve its core calendar-related functionality, including:</p>
+<ul>
+    <li>authenticating the user's Google account</li>
+    <li>loading and displaying Google Calendar events</li>
+    <li>searching calendar events</li>
+    <li>creating and editing events</li>
+    <li>displaying event reminders and notifications</li>
+    <li>postponing reminders</li>
+    <li>supporting callback and meeting reminders</li>
+    <li>synchronizing calendar changes</li>
+    <li>supporting optional Google Tasks functionality</li>
+    <li>creating events from information selected by the user on an active webpage</li>
+    <li>remembering Planner settings and preferences</li>
+</ul>
+<p>User data is not used for creditworthiness, lending decisions, or unrelated profiling.</p>
+<h2>3. Data Storage</h2>
+<p>Some Planner data is stored locally using browser extension storage.</p>
+<p>This may include settings, cached calendar information, reminder state and other information required for Planner to function.</p>
+<p>Locally stored extension data may remain on the device until it is cleared by the user, removed by the browser, or deleted when the extension is uninstalled.</p>
+<p>Authentication tokens may remain available until they expire, are revoked, the user signs out, or the relevant stored authentication information is removed.</p>
+<p>If you enable browser sync for dismissed or snoozed reminders, Planner uses Chrome Sync to transfer reminder state, including event and calendar identifiers and reminder times, between your browsers.</p>
+<h2>4. Data Transmission</h2>
+<p>Planner communicates with Google services when necessary to provide its functionality, including:</p>
+<ul>
+    <li>Google Calendar API</li>
+    <li>Google Tasks API</li>
+    <li>Google People API for optional attendee suggestions</li>
+    <li>Google OAuth and identity services</li>
+    <li>Google services used for calendar synchronization and notifications</li>
+</ul>
+<p>Depending on the browser and feature being used, Planner may also communicate with Google-hosted backend infrastructure, including Firebase and Cloud Run services for realtime synchronization. These services handle calendar change signals used to refresh the extension.</p>
+<p>Such communication is used only to provide extension functionality. Planner uses a Cloudflare Workers service to exchange Google authorization codes and refresh access tokens. Authorization codes, access tokens and refresh tokens pass through this service solely to maintain the user's Google connection. The handler does not persist these tokens or log their values. Calendar and task content is exchanged directly between the extension and Google APIs. The extension stores authentication tokens locally on the user's device. Cloudflare may process technical connection metadata to operate and protect its infrastructure.</p>
+<p>The public site is hosted on GitHub Pages. GitHub logs and stores visitor IP addresses for security purposes. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<h2>5. Sharing of User Data</h2>
+<p>Planner does <strong>not sell user data</strong>.</p>
+<p>Planner does not transfer user data to third parties for:</p>
+<ul>
+    <li>advertising</li>
+    <li>marketing</li>
+    <li>creditworthiness assessment</li>
+    <li>lending</li>
+    <li>unrelated profiling</li>
+</ul>
+<p>Information may be transmitted to Google services when necessary to authenticate the user, access Google Calendar or Tasks, synchronize data, or perform another feature explicitly requested by the user.</p>
+<p>Authentication data is also transmitted to Cloudflare solely for the Google sign-in and token renewal described above. Information may also be disclosed where required by applicable law.</p>
+<h2>6. Google API Services User Data</h2>
+<p>Planner's use and transfer of information received from Google APIs will adhere to the <strong><a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a></strong>, including the Limited Use requirements. Planner also follows the <strong><a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy</a></strong>, including its Limited Use requirements.</p>
+<p>Information obtained through Google APIs is used only to provide or improve user-facing features that are prominent in Planner's interface and directly requested by the user.</p>
+<p>Google API data is not used for advertising or sold to third parties.</p>
+<h2>7. Browser Permissions</h2>
+<p>Planner requests browser permissions only when they are required for extension functionality.</p>
+<p>These permissions may be used to:</p>
+<ul>
+    <li>schedule reminders</li>
+    <li>store settings and calendar cache</li>
+    <li>display notifications</li>
+    <li>authenticate with Google</li>
+    <li>provide optional text-to-speech reminders</li>
+    <li>synchronize calendar changes</li>
+    <li>create events from the currently active tab after a user action</li>
+    <li>display Planner in the browser side panel</li>
+    <li>correctly position reminder windows across available displays</li>
+    <li>perform background or offscreen operations required for reminders and synchronization</li>
+</ul>
+<p>Planner does not use these permissions to continuously monitor unrelated browsing activity.</p>
+<h2>8. Data Retention and Deletion</h2>
+<p>Users can stop Planner from accessing their Google account by removing the extension or revoking its Google account access.</p>
+<p>Users can also remove locally stored Planner data in Planner under Settings → Administrator → Reset settings, or by uninstalling Planner.</p>
+<p>You can revoke access under Google Account → Security → Third-party connections. Contact the developer at the address below for questions about access or deletion.</p>
+<h2>9. Security</h2>
+<p>Planner uses standard browser and Google authentication mechanisms to access Google services.</p>
+<p>Reasonable measures are used to limit access to data to what is necessary for Planner's functionality.</p>
+<p>However, no method of electronic storage or transmission can guarantee absolute security.</p>
+<h2>10. Children's Privacy</h2>
+<p>Planner is not designed specifically for children and does not knowingly collect personal information from children for advertising or profiling purposes.</p>
+<h2>11. Changes to This Privacy Policy</h2>
+<p>This Privacy Policy may be updated when Planner's functionality, permissions, data practices, or applicable requirements change.</p>
+<p>The latest version of this Privacy Policy will be made available at the same public URL.</p>
+<h2>12. Contact</h2>
+<p><strong>Developer:</strong> Irina Brovarskaya<br>
+<strong>Extension:</strong> Planner<br>
+<strong>Email:</strong> <a href="mailto:irinkabrvr@gmail.com">irinkabrvr@gmail.com</a></p>
+<p><a href="./">Planner home</a></p></main></body>
+</html>
